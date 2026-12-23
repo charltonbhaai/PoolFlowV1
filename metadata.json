@@ -1,0 +1,6 @@
+{
+  "name": "PoolFlow — Pool Filter & Pump Simulator",
+  "description": "Interactive hydraulic simulator visualizing water flow, particle physics, and multiport valve phases across a pool pump, sand filter, backwash, rinse, waste, and recirculation system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
